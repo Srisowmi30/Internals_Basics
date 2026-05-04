@@ -1,0 +1,17 @@
+{
+  "health_endpoint": "/heartbeat",
+  "predict_endpoint": "/predict",
+  "port": 8080,
+  "health_response": {
+    "status": "running",
+    "model": "best_model",
+    "version": "1.0"
+  },
+  "test_input": {
+    "cement_kg": 330.6,
+    "water_ratio": 0.5,
+    "aggregate_size_mm": 18.9,
+    "curing_days": 11
+  },
+  "prediction": 36.922000000000004
+}
